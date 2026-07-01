@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+streamlit
+python-docx
+openpyxl
+pydantic
+python-dotenv
+sentence-transformers
